@@ -1,1 +1,1 @@
-Для создания Aruca маркеров нам нужны 4х4, 50. [aruca_marker](https://chev.me/arucogen/?ysclid=mitxyxffd3356705502)
+Для создания Aruca маркеров нам нужны 4х4, 50, 50мм. [aruca_marker](https://chev.me/arucogen/?ysclid=mitxyxffd3356705502)
